@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Gengar Akatsuki Widget</string>
+    <string name="widget_description">Reloj flotante en nube Akatsuki de cristal oscuro</string>
+    <string name="btn_pin_widget">Añadir widget a la pantalla</string>
+    <string name="manual_add_hint">Mantén pulsado un espacio vacío en tu pantalla de inicio → Widgets → Gengar Akatsuki Widget.</string>
+</resources>
